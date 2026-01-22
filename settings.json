@@ -1,0 +1,261 @@
+{
+    "$help": "https://aka.ms/terminal-documentation",
+    "$schema": "https://raw.githubusercontent.com/microsoft/terminal/main/doc/cascadia/profiles.schema.json",
+    "actions": 
+    [
+        {
+            "command": 
+            {
+                "action": "multipleActions",
+                "actions": 
+                [
+                    {
+                        "action": "clearBuffer",
+                        "clear": "all"
+                    }
+                ]
+            },
+            "id": "User.softResetTerminal",
+            "name": "Soft reset terminal"
+        },
+        {
+            "command": 
+            {
+                "action": "showSuggestions",
+                "source": "all"
+            },
+            "id": "User.userShowSuggestions"
+        },
+        {
+            "command": "toggleFocusMode",
+            "id": "User.toggleFocusMode"
+        },
+        {
+            "command": 
+            {
+                "action": "sendInput",
+                "input": "\n"
+            },
+            "id": "User.OpenNextLine",
+            "name": "Open Next Line"
+        },
+        {
+            "command": "terminalChat",
+            "id": "User.terminalChat"
+        },
+        {
+            "command": 
+            {
+                "action": "multipleActions",
+                "actions": 
+                [
+                    {
+                        "action": "sendInput",
+                        "input": "\u001b[24~b"
+                    }
+                ]
+            },
+            "id": "User.sendCompletionsMulti",
+            "name": "U.sendCompletionsMulti"
+        },
+        {
+            "command": 
+            {
+                "action": "globalSummon",
+                "name": "_quake",
+                "toggleVisibility": true
+            },
+            "id": "User.QuakeMode"
+        }
+    ],
+    "aiConfig": 
+    {
+        "activeProvider": "githubCopilot"
+    },
+    "centerOnLaunch": true,
+    "compatibility.allowHeadless": true,
+    "copyFormatting": "html",
+    "copyOnSelect": true,
+    "defaultProfile": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
+    "initialCols": 160,
+    "initialRows": 40,
+    "keybindings": 
+    [
+        {
+            "id": "User.softResetTerminal",
+            "keys": "ctrl+alt+r"
+        },
+        {
+            "id": "User.userShowSuggestions",
+            "keys": "ctrl+shift+period"
+        },
+        {
+            "id": "User.sendCompletionsMulti",
+            "keys": "ctrl+y"
+        },
+        {
+            "id": "User.toggleFocusMode",
+            "keys": "ctrl+alt+shift+q"
+        },
+        {
+            "id": "Terminal.DuplicatePaneAuto",
+            "keys": "alt+shift+d"
+        },
+        {
+            "id": "User.OpenNextLine",
+            "keys": "shift+enter"
+        },
+        {
+            "id": "Terminal.CopyToClipboard",
+            "keys": "ctrl+shift+c"
+        },
+        {
+            "id": "Terminal.PasteFromClipboard",
+            "keys": "ctrl+shift+v"
+        },
+        {
+            "id": "User.terminalChat",
+            "keys": "alt+c"
+        },
+        {
+            "id": "Terminal.QuakeMode",
+            "keys": "win+'"
+        },
+        {
+            "id": "User.QuakeMode",
+            "keys": "win+\\"
+        }
+    ],
+    "newTabMenu": 
+    [
+        {
+            "icon": null,
+            "profile": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
+            "type": "profile"
+        },
+        {
+            "icon": null,
+            "profile": "{057f89fd-84b2-4c91-9798-6e9edc962a5b}",
+            "type": "profile"
+        },
+        {
+            "icon": null,
+            "profile": "{d8e96812-b789-5068-a5ae-10b2fb53e95f}",
+            "type": "profile"
+        },
+        {
+            "icon": null,
+            "profile": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
+            "type": "profile"
+        },
+        {
+            "type": "remainingProfiles"
+        },
+        {
+            "icon": null,
+            "profile": "{963ff2f7-6aed-5ce3-9d91-90d99571f53a}",
+            "type": "profile"
+        }
+    ],
+    "profiles": 
+    {
+        "defaults": 
+        {
+            "font": 
+            {
+                "face": "MesloLGSDZ Nerd Font Mono"
+            }
+        },
+        "list": 
+        [
+            {
+                "commandline": "%SystemRoot%\\System32\\cmd.exe",
+                "guid": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
+                "hidden": false,
+                "name": "Command Prompt"
+            },
+            {
+                "experimental.rainbowSuggestions": true,
+                "guid": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
+                "hidden": false,
+                "name": "PowerShell",
+                "showMarksOnScrollbar": true,
+                "source": "Windows.Terminal.PowershellCore"
+            },
+            {
+                "colorScheme": "Campbell",
+                "guid": "{d8e96812-b789-5068-a5ae-10b2fb53e95f}",
+                "hidden": false,
+                "icon": "ms-appx:///ProfileIcons/{9acb9455-ca41-5af7-950f-6bca1bc9722f}.png",
+                "name": "Ubuntu 24.04.1 LTS",
+                "pathTranslationStyle": "wsl",
+                "source": "CanonicalGroupLimited.Ubuntu24.04LTS_79rhkp1fndgsc"
+            },
+            {
+                "commandline": "\"C:\\Program Files\\Git\\bin\\bash.exe\" -l -i",
+                "guid": "{057f89fd-84b2-4c91-9798-6e9edc962a5b}",
+                "hidden": false,
+                "name": "GitBash"
+            },
+            {
+                "commandline": "%SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+                "guid": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
+                "hidden": true,
+                "name": "Windows PowerShell"
+            },
+            {
+                "guid": "{963ff2f7-6aed-5ce3-9d91-90d99571f53a}",
+                "hidden": true,
+                "icon": "ms-appx:///ProfileIcons/{9acb9455-ca41-5af7-950f-6bca1bc9722f}.png",
+                "name": "Ubuntu-24.04",
+                "source": "Windows.Terminal.Wsl"
+            },
+            {
+                "guid": "{b453ae62-4e3d-5e58-b989-0a998ec441b8}",
+                "hidden": true,
+                "name": "Azure Cloud Shell",
+                "source": "Windows.Terminal.Azure"
+            },
+            {
+                "guid": "{16208362-94fc-5b1f-a491-5b2624d5ab56}",
+                "hidden": true,
+                "name": "Visual Studio Debug Console",
+                "source": "VSDebugConsole"
+            },
+            {
+                "guid": "{45b02c85-c0fa-5a5c-9565-88eb3abfe3d0}",
+                "hidden": false,
+                "name": "Developer Command Prompt for VS 18",
+                "source": "Windows.Terminal.VisualStudio"
+            },
+            {
+                "guid": "{5eaf32fb-36d4-547c-b9fc-c216d7169a72}",
+                "hidden": false,
+                "name": "Developer PowerShell for VS 18",
+                "source": "Windows.Terminal.VisualStudio"
+            },
+            {
+                "guid": "{a3de9bdc-a4a1-51d7-88ee-124f536a7357}",
+                "hidden": false,
+                "name": "SSH - desktop.lan desktop",
+                "source": "Windows.Terminal.SSH"
+            },
+            {
+                "guid": "{d85e4182-05e3-5367-936b-8168d389853a}",
+                "hidden": false,
+                "name": "SSH - macbookpro.lan macbookpro mbp",
+                "source": "Windows.Terminal.SSH"
+            },
+            {
+                "guid": "{b2800f36-3fc6-5ec7-aa84-c22b18c555bf}",
+                "hidden": false,
+                "name": "SSH - phone.lan phone ph",
+                "source": "Windows.Terminal.SSH"
+            }
+        ]
+    },
+    "schemes": [],
+    "tabSwitcherMode": "disabled",
+    "themes": [],
+    "windowingBehavior": "useExisting"
+}
